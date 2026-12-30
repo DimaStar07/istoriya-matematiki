@@ -1,16 +1,25 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>История математики — таймлайн</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#FBFAF6;color:#17262D}
-header{padding:26px 20px 12px;border-bottom:1px solid #E4E0D6}h1{margin:0 0 6px;font-size:26px}.sub{color:#5b6b73;font-size:14px}
-main{max-width:860px;margin:0 auto;padding:18px}
-.timeline{position:relative;padding-left:28px}
-.timeline::before{content:'';position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:#E4E0D6}
-.ev{position:relative;margin-bottom:16px;background:#fff;border:1px solid #E4E0D6;border-radius:12px;padding:12px 14px}
-.ev::before{content:'';position:absolute;left:-24px;top:16px;width:12px;height:12px;border-radius:50%;background:#B8471C;border:2px solid #FBFAF6}
-.ev b{display:block;font-size:15px;margin-bottom:2px}.ev .y{color:#17697F;font-weight:700;margin-right:8px}
-.ev .d{font-size:14px;color:#5b6b73}
-.note{font-size:14px;color:#5b6b73;background:#f4f2ec;border-radius:10px;padding:12px 14px;margin:14px 0;line-height:1.6}</style></head>
-<body><header><h1>История математики — таймлайн</h1><div class="sub">Ключевые события от древности до наших дней: кто, когда и что открыл.</div></header>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>История математики — таймлайн</title><style>
+:root{--bg:#0a0e1a;--card:#141b2d;--line:#232c45;--ink:#e8ecf5;--mut:#8b96b0;--b1:#3b82f6;--b2:#8b5cf6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;background:radial-gradient(1100px 500px at 50% -100px,rgba(59,130,246,.16),transparent 60%),radial-gradient(800px 400px at 110% 20%,rgba(139,92,246,.12),transparent 60%),var(--bg);color:var(--ink)}
+header{max-width:860px;margin:0 auto;padding:44px 20px 14px}
+h1{margin:0 0 10px;font-size:clamp(26px,5vw,40px);letter-spacing:-.02em;background:linear-gradient(90deg,#60a5fa,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:14.5px}
+main{max-width:860px;margin:0 auto;padding:10px 20px 56px}
+.note{font-size:14px;color:var(--mut);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--b1);border-radius:12px;padding:13px 16px;margin:14px 0 22px;line-height:1.6}
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(#3b82f6,#8b5cf6)}
+.ev{position:relative;margin-bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .18s,border-color .18s,box-shadow .18s}
+.ev:hover{transform:translateX(4px);border-color:#3b82f6;box-shadow:0 10px 26px rgba(59,130,246,.18)}
+.ev::before{content:'';position:absolute;left:-26px;top:18px;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#3b82f6,#8b5cf6);box-shadow:0 0 0 3px var(--bg),0 0 10px rgba(139,92,246,.6)}
+.ev b{display:block;font-size:15.5px;margin-bottom:3px}
+.ev .y{background:linear-gradient(90deg,#60a5fa,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;margin-right:8px;font-variant-numeric:tabular-nums}
+.ev .d{font-size:14px;color:var(--mut)}
+@media(max-width:520px){.timeline{padding-left:24px}.ev::before{left:-21px}}
+</style></head>
+<body><header><h1>📜 История математики — таймлайн</h1><div class="sub">Ключевые события от древности до наших дней: кто, когда и что открыл.</div></header>
 <main>
-<div class="note">Нажми на событие — узнаешь, что это было и почему важно. Математика создавалась тысячелетиями, и почти каждый великий учёный здесь — человек, а не «формула».</div>
+<div class="note">Нажми на событие — узнаешь, что это было и почему важно. Математика создавалась тысячелетиями, и почти каждый великий учёный здесь — <b style="color:#a5b4fc">человек</b>, а не «формула».</div>
 <div class="timeline" id="tl"></div>
 </main>
 <script>
